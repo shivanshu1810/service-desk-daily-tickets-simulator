@@ -34,6 +34,28 @@ I closed 5 more tickets and got 103 points. I now have 262 points in total and a
 4. An employee moved to a new team and could not open her files and folders. In the Directory I added her to the IT Infrastructure group and removed her from the Engineering group. +20 points.
 5. A user's second monitor was black and showed No Signal, even though the monitor worked on a coworker's laptop. I updated the integrated graphics driver and restarted the PC, and the second monitor was detected again. +18 points.
 
+## November 15, 2026
+
+I closed 5 more tickets and got 97 points. I now have 359 points in total and a Silver rank. I have closed 20 tickets so far. I am 5 points away from the Troubleshooter rank.
+
+1. HIGH. A user's VPN kept dropping every 15 to 20 minutes. I had him power-cycle his modem and router for 30 seconds, restart his computer and reconnect the VPN. It still would not stay connected, so I advised him to contact his internet provider to check for an outage or line issue. +20 points.
+2. HIGH. A user could not download email attachments. I connected to her PC by Remote Desktop, opened Control Panel, and repaired the Mail Client in Programs and Features. She tested downloading an attachment and confirmed it works. +18 points.
+3. A user's special keyboard keys stopped working after a reimage. In Device Manager the keyboard was sitting under Other devices with a driver warning. I downloaded the official driver from the maker's website, installed it and restarted the PC. The macro keys, media buttons and RGB lights all work again. +15 points.
+4. HIGH. A user came back from six weeks of leave and no email was arriving. A mail trace showed her messages failing because the mailbox could not be accessed. Her account was enabled and not locked, but her mailbox was disabled. I enabled the mailbox, ran the trace again and every message showed Delivered. She confirmed her email is back to normal. +22 points.
+5. HIGH. A user's laptop charger died, with no charging light, and the laptop was running on battery. I confirmed the charger was at fault, got his shipping address, and shipped a replacement charger by rush delivery. He confirmed it arrived, he plugged it in and it is working perfectly. +22 points.
+
+Two more tickets are still waiting in my queue (a drive that keeps disappearing, and a new phone that will not connect to email). The free plan gives me 5 tickets a day, so those wait for the next day.
+
+## November 18, 2026
+
+I closed 5 more tickets and got 92 points. I now have 451 points in total and a Silver rank. I have closed 25 tickets so far. I earned the Troubleshooter badge today for closing 25 tickets. I am 299 points away from the Gold rank.
+
+1. A remote worker could not open the Engineering shared drive and got a network path not found error, but her internet and email worked. Her company VPN was disconnected. I connected the VPN and checked the drive in File Explorer. All the folders were there. +20 points.
+2. HIGH. A user's headset was not seen by her computer, but it worked on her own laptop. In Device Manager the headset was under Other devices with a driver warning, Code 28. The automatic driver search found nothing, so I downloaded the right driver from the maker's official website, installed it as admin and restarted the PC. +18 points.
+3. A user's Mail app kept asking for her password again and again, even though the password was right. I repaired the Mail Client in Control Panel, under Programs and Features, and the repair finished. +18 points.
+4. A user's Cloud Drive kept showing errors and making duplicate files with conflict in the name. The sync was old. I ran Sync and it finished with all files synced. I told him not to delete the conflict copies until he compares them or checks the version history. +18 points.
+5. HIGH. A user's laptop said the disk was full and he could not save any files. Only 3 GB was free. I ran Disk Cleanup and removed temporary files, update cleanup files and temporary internet files. That freed 22.4 GB, and the disk now has 25.4 GB free. +18 points.
+
 The screenshots in this repo show my dashboard, my finished tickets, and one ticket in full detail.
 
 These are the same day to day tasks I did as a Tier 1 Service Desk Analyst at Royal Victoria Regional Health Centre.
