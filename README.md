@@ -61,3 +61,11 @@ The screenshots in this repo show my dashboard, my finished tickets, and one tic
 These are the same day to day tasks I did as a Tier 1 Service Desk Analyst at Royal Victoria Regional Health Centre.
 
 I will add more days as I do more tickets.
+
+## November 22, 2026
+
+Practice session. I worked through 3 Tier 1 practice tickets today to keep my troubleshooting steps sharp.
+
+1. A user reset her password but still could not sign in, and the MFA prompt never arrived. I checked the account first and the password reset had worked, but her authenticator was still registered to her old phone. I removed the old MFA method, had her register the new phone, and confirmed she could sign in on her laptop and on webmail.
+2. A user's Outlook was not syncing and showed Disconnected, but webmail worked fine. I checked the connection status, then took Outlook offline and back online, which did not fix it. I created a new Outlook profile and let it rebuild the mailbox cache, and mail started flowing again. I left the old profile in place until she confirmed all her mail was there.
+3. A user's printer showed Offline even though it was powered on and connected to the network. I read the printer's IP address from its display and pinged it from her PC, and it answered. Her PC was printing to an old port address, so I updated the port to the correct IP, restarted the Print Spooler service, and a test page printed.
