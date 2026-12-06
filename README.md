@@ -69,3 +69,15 @@ Practice session. I worked through 3 Tier 1 practice tickets today to keep my tr
 1. A user reset her password but still could not sign in, and the MFA prompt never arrived. I checked the account first and the password reset had worked, but her authenticator was still registered to her old phone. I removed the old MFA method, had her register the new phone, and confirmed she could sign in on her laptop and on webmail.
 2. A user's Outlook was not syncing and showed Disconnected, but webmail worked fine. I checked the connection status, then took Outlook offline and back online, which did not fix it. I created a new Outlook profile and let it rebuild the mailbox cache, and mail started flowing again. I left the old profile in place until she confirmed all her mail was there.
 3. A user's printer showed Offline even though it was powered on and connected to the network. I read the printer's IP address from its display and pinged it from her PC, and it answered. Her PC was printing to an old port address, so I updated the port to the correct IP, restarted the Print Spooler service, and a test page printed.
+
+## December 6, 2026
+
+I closed 5 more tickets and got 135 points. I now have 586 points in total and a Silver rank. I have closed 30 tickets so far. I am 164 points away from Gold.
+
+1. A user moved from Sales to Marketing, but his D: drive kept going back to the old Sales share every morning. I checked his group policy results and he was still in the Sales Team group, so the Sales drive policy won every time he signed in. I removed him from the Sales Team group, signed him out and back in, and checked that D: now opens the Marketing share. +26 points.
+2. CRITICAL. A user's desktop was completely dead. No lights, no fan, no beep, even on a power outlet I knew worked, so the power supply or board had failed. I built a replacement desktop with the imaging server, named it SD1140, registered it as ready to deploy, checked it out to her, and shipped it with a return label for the dead one. +34 points.
+3. HIGH. A user forgot her password after a two week vacation. Her manager's approval alone was not enough to prove who she was, so I sent a code to her registered phone and matched the code she sent back. Then I reset her password, gave her a temporary one, and told her to change it at her next sign in. +25 points.
+4. A user had no new emails since yesterday. I ran a 48 hour mail trace. Mail was delivered fine until about 1 AM, then senders got a "mailbox cannot be accessed" bounce. His mailbox was disabled, and it was not full (2.93 of 5 GB used), so I enabled it again and mail started flowing. People whose mail bounced have to send it again. +28 points.
+5. HIGH. A user working from home could not open any network drive. Every drive said the network path was not found, but her internet and email worked. Her VPN client was disconnected, so I connected the corporate VPN, checked the tunnel was up, and opened her D: drive to prove it worked. +22 points.
+
+My badges so far: First Ticket, Getting Started, Troubleshooter, Speed Demon and Sharpshooter. My next goal is the Helpdesk Hero badge at 50 tickets. I have 20 to go.
